@@ -12,6 +12,16 @@ Native Android app for **Android 15 (API 35)** on **Pixel 6a (arm64-v8a)**, writ
 Output APK: `app/build/outputs/apk/debug/app-debug.apk`
 (build it locally; no prebuilt APK is bundled).
 
+## Screenshots
+
+| Home | Courses | Analysis |
+| --- | --- | --- |
+| ![Home](screenshots/home.jpg) | ![Courses](screenshots/courses.jpg) | ![Analysis](screenshots/analyzer.jpg) |
+
+| Appearance | Grades and AI |
+| --- | --- |
+| ![Appearance](screenshots/appearance.jpg) | ![Grades and AI](screenshots/grades-ai.jpg) |
+
 Create `local.properties` with `sdk.dir` pointing at the Android SDK (Android Studio does this). `targetSdk = 35` (Android 15); `compileSdk = 37`; `minSdk = 26`; `applicationId = com.qoodle.android`; NDK ABIs `arm64-v8a`, `armeabi-v7a`, `x86_64` (Pixel 6a = arm64).
 
 ## Login
